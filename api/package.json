@@ -19,6 +19,8 @@
     "mongodb": "7.5.0"
   },
   "overrides": {
-    "@graphql-tools/utils@<12.1.0": "12.1.0"
+    "@graphql-tools/utils@<12.1.0": "12.1.0",
+    "glob": "14.0.6",
+    "minimatch": "11.0.8"
   }
 }
